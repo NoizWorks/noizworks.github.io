@@ -10,7 +10,7 @@ This repository serves the NoizWorks homepage, the MediaLatch product page and t
 
 GitHub Pages serves `main:/`. HTML, CSS and local SVG/PNG assets require no build step. Pages use Google Fonts for Space Grotesk, Inter and JetBrains Mono with system fallbacks; the site has no analytics. `site.css` is the active stylesheet; the historical `styles.css` is not loaded by the pages.
 
-The product pages describe 3.2.1. The author no longer maintains MediaLatch. [Full source and build instructions](https://github.com/NoizWorks/MediaLatch) are available under MIT. The [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) lists the Store version.
+The product pages describe 3.2.1. MediaLatch is partially maintained. Updates are a low priority and come as time permits. Pull requests and forks are welcome. [Full source and build instructions](https://github.com/NoizWorks/MediaLatch) are available under MIT. The [Chrome Web Store](https://chromewebstore.google.com/detail/medialatch/cimghidldpjhhhngdhigddjfpcofhbmh) lists the Store version.
 
 For MediaLatch OAuth branding, use the product homepage `/medialatch/` and the same shared `/privacy.html` linked there. The policy names MediaLatch and describes its specific behavior; future projects require their own disclosures before launch.
 
